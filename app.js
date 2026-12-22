@@ -21,12 +21,12 @@ function render(){
   const dark=document.documentElement.dataset.theme==='dark';
   const h=$('head');h.style.setProperty('--c',pc);
   h.innerHTML=`<div class="top"><button id="prev" aria-label="Semaine précédente">‹</button>
-    <h1>Semaine ${w.num}<small>du ${fmt(w.start)} au ${fmt(w.end)}</small></h1>
+    <h1>🏃 Semaine ${w.num}<small>du ${fmt(w.start)} au ${fmt(w.end)}</small></h1>
     <button id="next" aria-label="Semaine suivante">›</button>
     <button id="zoom" title="Taille du texte">A+</button>
     <button id="today" title="Aujourd'hui">📍</button>
     <button id="theme" title="Mode clair/sombre">${dark?'☀️':'🌙'}</button></div>
-    <div class="stats"><span class="chip phase">${esc(w.phase)}</span><span class="chip">🏃 ${w.volume} km</span>
+    <div class="stats"><span class="chip phase">${esc(w.phase)}</span><span class="chip">📊 ${w.volume} km</span>
     <span class="chip">⛰ Sortie longue ${w.longRun} km</span></div>
     <div class="goal">🎯 ${esc(w.goal)}</div>`;
   $('days').innerHTML=w.days.map((x,i)=>`<button class="d tint ${i===di?'sel':''} ${x.date===todayIso?'today':''}" data-i="${i}" style="--c:${tc(x.type)}">${x.day.slice(0,3)}<b>${x.date.slice(8)}</b></button>`).join('');

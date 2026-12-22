@@ -1,4 +1,4 @@
-"""Lit le plan Excel et génère plan.json + index.html (données embarquées).
+﻿"""Lit le plan Excel et génère plan.json + index.html (données embarquées).
 
 Usage : python build_plan.py [chemin_excel]
 """
@@ -10,7 +10,7 @@ from pathlib import Path
 import openpyxl
 
 HERE = Path(__file__).parent
-DEFAULT_XLSX = Path(r"C:\Users\cagobian\OneDrive - THALES SA\Documents\2026\ADMIN\Cyril\plan_Marathon_Avignon_Sub4h.xlsx")
+DEFAULT_XLSX = Path(r"C:\Users\cagobian\OneDrive - THALES SA\Documents\2026\ADMIN\Cyril\Plan_Marathon_Avignon_3h50.xlsx")
 
 
 def color(cell):

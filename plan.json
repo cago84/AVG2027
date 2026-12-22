@@ -26,8 +26,8 @@
      "title": "MP intro",
      "type": "Qualité",
      "content": "15' éch\n3x8' @MP (récup 2' trot)\n10' retour",
-     "pace": "Éch/retour : 5:50 - 6:20/km\nActif : 5:30 - 5:40/km",
-     "hr": "Éch/retour 130-145\nActif 145-155",
+     "pace": "Éch/retour : 5:50 - 6:20/km\nActif : 5:22 - 5:32/km",
+     "hr": "Éch/retour 130-145\nActif 146-156",
      "bike": "Non",
      "km": 8.5
     },
@@ -114,8 +114,8 @@
      "title": "MP 3x10'",
      "type": "Qualité",
      "content": "15' éch\n3x10' @MP (récup 2' trot)\n10' retour",
-     "pace": "Éch/retour : 5:50 - 6:20/km\nActif : 5:30 - 5:40/km",
-     "hr": "Éch/retour 130-145\nActif 145-155",
+     "pace": "Éch/retour : 5:50 - 6:20/km\nActif : 5:22 - 5:32/km",
+     "hr": "Éch/retour 130-145\nActif 146-156",
      "bike": "Non",
      "km": 9.5
     },
@@ -202,8 +202,8 @@
      "title": "MP 2x20'",
      "type": "Qualité",
      "content": "15' éch\n2x20' @MP (récup 3' trot)\n10' retour",
-     "pace": "Éch/retour : 5:50 - 6:20/km\nActif : 5:30 - 5:40/km",
-     "hr": "Éch/retour 130-145\nActif 145-155",
+     "pace": "Éch/retour : 5:50 - 6:20/km\nActif : 5:22 - 5:32/km",
+     "hr": "Éch/retour 130-145\nActif 146-156",
      "bike": "Non",
      "km": 12
     },
@@ -256,9 +256,9 @@
      "day": "Dimanche",
      "title": "Sortie longue 20 km",
      "type": "Sortie longue",
-     "content": "20 km au total\n16 km EF\n4 km @MP (derniers km)\nRavito : 1 gel toutes les 25' (60-80 g glucides/h), eau à chaque point",
-     "pace": "EF : 5:50 - 6:20/km\nMP : 5:30 - 5:40/km",
-     "hr": "EF 130-145\nMP 145-155",
+     "content": "20 km au total\n15 km EF\n5 km @MP (derniers km)\nRavito : 1 gel toutes les 25' (60-80 g glucides/h), eau à chaque point",
+     "pace": "EF : 5:50 - 6:20/km\nMP : 5:22 - 5:32/km",
+     "hr": "EF 130-145\nMP 146-156",
      "bike": "Non",
      "km": 20
     }
@@ -359,7 +359,7 @@
    "phase": "Spécifique",
    "volume": 64,
    "longRun": 22,
-   "goal": "Sortie longue avec 8 km à allure marathon",
+   "goal": "Sortie longue avec 9 km à allure marathon",
    "days": [
     {
      "date": "2027-01-18",
@@ -378,8 +378,8 @@
      "title": "MP 3x3 km",
      "type": "Qualité",
      "content": "15' éch\n3x3 km @MP (récup 2' trot)\n10' retour",
-     "pace": "Éch/retour : 5:50 - 6:20/km\nActif : 5:30 - 5:40/km",
-     "hr": "Éch/retour 130-145\nActif 145-155",
+     "pace": "Éch/retour : 5:50 - 6:20/km\nActif : 5:22 - 5:32/km",
+     "hr": "Éch/retour 130-145\nActif 146-156",
      "bike": "Non",
      "km": 14
     },
@@ -432,9 +432,9 @@
      "day": "Dimanche",
      "title": "Sortie longue 22 km",
      "type": "Sortie longue",
-     "content": "22 km au total\n14 km EF\n8 km @MP (derniers km)\nRavito : 1 gel toutes les 25' (60-80 g glucides/h), eau à chaque point",
-     "pace": "EF : 5:50 - 6:20/km\nMP : 5:30 - 5:40/km",
-     "hr": "EF 130-145\nMP 145-155",
+     "content": "22 km au total\n13 km EF\n9 km @MP (derniers km)\nRavito : 1 gel toutes les 25' (60-80 g glucides/h), eau à chaque point",
+     "pace": "EF : 5:50 - 6:20/km\nMP : 5:22 - 5:32/km",
+     "hr": "EF 130-145\nMP 146-156",
      "bike": "Non",
      "km": 22
     }
@@ -447,7 +447,7 @@
    "phase": "Spécifique",
    "volume": 67,
    "longRun": 24,
-   "goal": "10 km à allure marathon en sortie longue",
+   "goal": "24 km dont 11 km à allure marathon",
    "days": [
     {
      "date": "2027-01-25",
@@ -466,8 +466,8 @@
      "title": "MP 2x5 km",
      "type": "Qualité",
      "content": "15' éch\n2x5 km @MP (récup 3' trot)\n10' retour",
-     "pace": "Éch/retour : 5:50 - 6:20/km\nActif : 5:30 - 5:40/km",
-     "hr": "Éch/retour 130-145\nActif 145-155",
+     "pace": "Éch/retour : 5:50 - 6:20/km\nActif : 5:22 - 5:32/km",
+     "hr": "Éch/retour 130-145\nActif 146-156",
      "bike": "Non",
      "km": 15
     },
@@ -520,9 +520,9 @@
      "day": "Dimanche",
      "title": "Sortie longue 24 km",
      "type": "Sortie longue",
-     "content": "24 km au total\n14 km EF\n10 km @MP (derniers km)\nRavito : 1 gel toutes les 25' (60-80 g glucides/h), eau à chaque point",
-     "pace": "EF : 5:50 - 6:20/km\nMP : 5:30 - 5:40/km",
-     "hr": "EF 130-145\nMP 145-155",
+     "content": "24 km au total\n13 km EF\n11 km @MP (derniers km)\nRavito : 1 gel toutes les 25' (60-80 g glucides/h), eau à chaque point",
+     "pace": "EF : 5:50 - 6:20/km\nMP : 5:22 - 5:32/km",
+     "hr": "EF 130-145\nMP 146-156",
      "bike": "Non",
      "km": 24
     }
@@ -535,7 +535,7 @@
    "phase": "Spécifique",
    "volume": 50,
    "longRun": 23,
-   "goal": "Semi test dimanche (course ou chrono seul)",
+   "goal": "SEMI TEST dimanche en 1h47-1h49 : feu vert pour le 3h50",
    "days": [
     {
      "date": "2027-02-01",
@@ -608,8 +608,8 @@
      "day": "Dimanche",
      "title": "SEMI TEST 21,1 km",
      "type": "Semi test",
-     "content": "10' éch\n21,1 km à 5:10-5:20/km, contrôlé\nGel au 10e km\nObjectif : 1h49-1h52, finir fort sans craquer",
-     "pace": "Semi : 5:10 - 5:20/km (réglage course)",
+     "content": "10' éch\n21,1 km à 5:05-5:10/km, contrôlé\nGel au 10e km\nObjectif : 1h47-1h49 (valide le 3h50), finir fort sans craquer",
+     "pace": "Semi : 5:05 - 5:10/km (réglage course)",
      "hr": "Plafond 160 jusqu'au km 15",
      "bike": "Non",
      "km": 23
@@ -623,7 +623,7 @@
    "phase": "Spécifique",
    "volume": 67,
    "longRun": 32,
-   "goal": "SORTIE CLÉ 32 km (22 EF + 10 MP) avancée avant le ski",
+   "goal": "SORTIE CLÉ 32 km (20 EF + 12 MP) avancée avant le ski",
    "days": [
     {
      "date": "2027-02-08",
@@ -642,8 +642,8 @@
      "title": "MP 2x5 km",
      "type": "Qualité",
      "content": "15' éch\n2x5 km @MP (récup 3' trot)\n10' retour",
-     "pace": "Éch/retour : 5:50 - 6:20/km\nActif : 5:30 - 5:40/km",
-     "hr": "Éch/retour 130-145\nActif 145-155",
+     "pace": "Éch/retour : 5:50 - 6:20/km\nActif : 5:22 - 5:32/km",
+     "hr": "Éch/retour 130-145\nActif 146-156",
      "bike": "Non",
      "km": 15
     },
@@ -694,11 +694,11 @@
     {
      "date": "2027-02-14",
      "day": "Dimanche",
-     "title": "SORTIE CLÉ 32 km (avancée avant le ski)",
+     "title": "SORTIE CLÉ 32 km (20 EF + 12 MP, avancée avant le ski)",
      "type": "Sortie longue",
-     "content": "32 km au total\n22 km EF\n10 km @MP (derniers km)\nRavito : 1 gel toutes les 25' (60-80 g glucides/h), eau à chaque point",
-     "pace": "EF : 5:50 - 6:20/km\nMP : 5:30 - 5:40/km",
-     "hr": "EF 130-145\nMP 145-155",
+     "content": "32 km au total\n20 km EF\n12 km @MP (derniers km)\nRavito : 1 gel toutes les 25' (60-80 g glucides/h), eau à chaque point",
+     "pace": "EF : 5:50 - 6:20/km\nMP : 5:22 - 5:32/km",
+     "hr": "EF 130-145\nMP 146-156",
      "bike": "Non",
      "km": 32
     }
@@ -730,8 +730,8 @@
      "title": "MP 3x2 km",
      "type": "Qualité",
      "content": "15' éch\n3x2 km @MP (récup 2' trot)\n10' retour",
-     "pace": "Éch/retour : 5:50 - 6:20/km\nActif : 5:30 - 5:40/km",
-     "hr": "Éch/retour 130-145\nActif 145-155",
+     "pace": "Éch/retour : 5:50 - 6:20/km\nActif : 5:22 - 5:32/km",
+     "hr": "Éch/retour 130-145\nActif 146-156",
      "bike": "Non",
      "km": 12
     },
@@ -906,8 +906,8 @@
      "title": "MP 2x2 km (si jambes OK)",
      "type": "Qualité",
      "content": "15' éch\n2x2 km @MP (récup 3' trot)\nJambes lourdes : footing 40' EF à la place\n10' retour",
-     "pace": "Éch/retour : 5:50 - 6:20/km\nActif : 5:30 - 5:40/km",
-     "hr": "Éch/retour 130-145\nActif 145-155",
+     "pace": "Éch/retour : 5:50 - 6:20/km\nActif : 5:22 - 5:32/km",
+     "hr": "Éch/retour 130-145\nActif 146-156",
      "bike": "Non",
      "km": 9
     },
@@ -961,8 +961,8 @@
      "title": "Sortie longue 16 km",
      "type": "Sortie longue",
      "content": "16 km au total\n10 km EF\n6 km @MP (derniers km)\nRavito : 1 gel toutes les 25' (60-80 g glucides/h), eau à chaque point",
-     "pace": "EF : 5:50 - 6:20/km\nMP : 5:30 - 5:40/km",
-     "hr": "EF 130-145\nMP 145-155",
+     "pace": "EF : 5:50 - 6:20/km\nMP : 5:22 - 5:32/km",
+     "hr": "EF 130-145\nMP 146-156",
      "bike": "Non",
      "km": 16
     }
@@ -994,8 +994,8 @@
      "title": "Activation MP",
      "type": "Qualité",
      "content": "15' éch\n3x1 km @MP (récup 2' trot)\n10' retour",
-     "pace": "Éch/retour : 5:50 - 6:20/km\nActif : 5:30 - 5:40/km",
-     "hr": "Éch/retour 130-145\nActif 145-155",
+     "pace": "Éch/retour : 5:50 - 6:20/km\nActif : 5:22 - 5:32/km",
+     "hr": "Éch/retour 130-145\nActif 146-156",
      "bike": "Non",
      "km": 8
     },
@@ -1048,9 +1048,9 @@
      "day": "Dimanche",
      "title": "MARATHON D'AVIGNON",
      "type": "Course objectif",
-     "content": "42,195 km — objectif 3h55-3h58\nVoir onglet « Plan de course » (allures, ravitos, consignes)",
-     "pace": "MP : 5:36/km (zone 5:30 - 5:40/km)",
-     "hr": "≤ 155 bpm jusqu'au km 30",
+     "content": "42,195 km — objectif 3h50 (3h49-3h51)\nVoir onglet « Plan de course » (allures, ravitos, consignes)",
+     "pace": "MP : 5:27/km (zone 5:22 - 5:32/km)",
+     "hr": "≤ 156 bpm jusqu'au km 30",
      "bike": "Non",
      "km": 42.195
     }
