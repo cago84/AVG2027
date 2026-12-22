@@ -1,0 +1,40 @@
+const $=id=>document.getElementById(id);
+const fmt=s=>{const p=s.split('-');return p[2]+'/'+p[1]};
+const fmtLong=s=>new Date(s+'T12:00').toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long'});
+const todayIso=(()=>{const t=new Date();return t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0')})();
+const all=DATA.weeks.flatMap((w,wi)=>w.days.map((d,di)=>({wi,di})));
+const findToday=()=>all.find(x=>DATA.weeks[x.wi].days[x.di].date===todayIso);
+let wi=0,di=0;
+const hit=findToday();
+if(hit){wi=hit.wi;di=hit.di}
+function setTheme(t){document.documentElement.dataset.theme=t;localStorage.setItem('theme',t)}
+setTheme(localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light'));
+const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+function go(n){wi=n;di=Math.min(di,DATA.weeks[wi].days.length-1);render()}
+function render(){
+  const w=DATA.weeks[wi],d=w.days[di];
+  const pc=DATA.phaseColors[w.phase]||'#ccc',tc=t=>DATA.typeColors[t]||'#ddd';
+  const dark=document.documentElement.dataset.theme==='dark';
+  const h=$('head');h.style.setProperty('--c',pc);
+  h.innerHTML=`<div class="top"><button id="prev" aria-label="Semaine précédente">‹</button>
+    <h1>Semaine ${w.num}<small>du ${fmt(w.start)} au ${fmt(w.end)}</small></h1>
+    <button id="next" aria-label="Semaine suivante">›</button>
+    <button id="today" title="Aujourd'hui">📍</button>
+    <button id="theme" title="Mode clair/sombre">${dark?'☀️':'🌙'}</button></div>
+    <div class="stats"><span class="chip phase">${esc(w.phase)}</span><span class="chip">🏃 ${w.volume} km</span>
+    <span class="chip">⛰ Sortie longue ${w.longRun} km</span></div>
+    <div class="goal">🎯 ${esc(w.goal)}</div>`;
+  $('days').innerHTML=w.days.map((x,i)=>`<button class="d tint ${i===di?'sel':''} ${x.date===todayIso?'today':''}" data-i="${i}" style="--c:${tc(x.type)}">${x.day.slice(0,3)}<b>${x.date.slice(8)}</b></button>`).join('');
+  const c=$('card');c.style.setProperty('--c',tc(d.type));
+  const grid=d.type==='Repos'?'':`<div class="grid"><div class="k"><span>Allure cible</span>${esc(d.pace)}</div>
+    <div class="k"><span>FC cible</span>${esc(d.hr)}</div><div class="k"><span>Km estimés</span><b>${d.km} km</b></div>
+    <div class="k wide"><span>Remplaçable par vélo en salle</span>🚴 ${esc(d.bike)}</div></div>`;
+  c.innerHTML=`<span class="badge">${esc(d.type)}</span><h2>${esc(d.title)}</h2><div class="date">${fmtLong(d.date)}</div>
+    <div class="content">${esc(d.content)}</div>${grid}`;
+  $('prev').onclick=()=>{if(wi>0)go(wi-1)};
+  $('next').onclick=()=>{if(wi<DATA.weeks.length-1)go(wi+1)};
+  $('today').onclick=()=>{const t=findToday();wi=t?t.wi:0;di=t?t.di:0;render()};
+  $('theme').onclick=()=>{setTheme(dark?'light':'dark');render()};
+  document.querySelectorAll('.d').forEach(b=>b.onclick=()=>{di=+b.dataset.i;render()});
+}
+render();
