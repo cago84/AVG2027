@@ -1,4 +1,4 @@
-const $=id=>document.getElementById(id);
+﻿const $=id=>document.getElementById(id);
 const fmt=s=>{const p=s.split('-');return p[2]+'/'+p[1]};
 const fmtLong=s=>new Date(s+'T12:00').toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long'});
 const todayIso=(()=>{const t=new Date();return t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0')})();
@@ -9,6 +9,10 @@ const hit=findToday();
 if(hit){wi=hit.wi;di=hit.di}
 function setTheme(t){document.documentElement.dataset.theme=t;localStorage.setItem('theme',t)}
 setTheme(localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light'));
+const SCALES=[1,1.12,1.25,1.4];
+let sc=+localStorage.getItem('scale')||0;
+function applyScale(){document.documentElement.style.setProperty('--fs',SCALES[sc])}
+applyScale();
 const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
 function go(n){wi=n;di=Math.min(di,DATA.weeks[wi].days.length-1);render()}
 function render(){
@@ -19,6 +23,7 @@ function render(){
   h.innerHTML=`<div class="top"><button id="prev" aria-label="Semaine précédente">‹</button>
     <h1>Semaine ${w.num}<small>du ${fmt(w.start)} au ${fmt(w.end)}</small></h1>
     <button id="next" aria-label="Semaine suivante">›</button>
+    <button id="zoom" title="Taille du texte">A+</button>
     <button id="today" title="Aujourd'hui">📍</button>
     <button id="theme" title="Mode clair/sombre">${dark?'☀️':'🌙'}</button></div>
     <div class="stats"><span class="chip phase">${esc(w.phase)}</span><span class="chip">🏃 ${w.volume} km</span>
@@ -33,6 +38,7 @@ function render(){
     <div class="content">${esc(d.content)}</div>${grid}`;
   $('prev').onclick=()=>{if(wi>0)go(wi-1)};
   $('next').onclick=()=>{if(wi<DATA.weeks.length-1)go(wi+1)};
+  $('zoom').onclick=()=>{sc=(sc+1)%SCALES.length;localStorage.setItem('scale',sc);applyScale()};
   $('today').onclick=()=>{const t=findToday();wi=t?t.wi:0;di=t?t.di:0;render()};
   $('theme').onclick=()=>{setTheme(dark?'light':'dark');render()};
   document.querySelectorAll('.d').forEach(b=>b.onclick=()=>{di=+b.dataset.i;render()});
