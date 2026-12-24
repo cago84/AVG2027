@@ -58,6 +58,8 @@ def main():
             "date": iso(r[1].value), "day": txt(r[2].value), "title": txt(r[3].value),
             "type": typ, "content": txt(r[5].value), "pace": txt(r[6].value),
             "hr": txt(r[7].value), "bike": txt(r[8].value), "km": num(r[9].value),
+            "done": txt(r[10].value) if len(r) > 10 else "",
+            "analysis": txt(r[11].value) if len(r) > 11 else "",
         })
 
     data = {"weeks": [weeks[k] for k in sorted(weeks)],

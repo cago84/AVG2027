@@ -4,7 +4,7 @@ const fmtLong=s=>new Date(s+'T12:00').toLocaleDateString('fr-FR',{weekday:'long'
 const todayIso=(()=>{const t=new Date();return t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0')})();
 const all=DATA.weeks.flatMap((w,wi)=>w.days.map((d,di)=>({wi,di})));
 const findToday=()=>all.find(x=>DATA.weeks[x.wi].days[x.di].date===todayIso);
-let wi=0,di=0;
+let wi=0,di=0,tab='plan';
 const hit=findToday();
 if(hit){wi=hit.wi;di=hit.di}
 function setTheme(t){document.documentElement.dataset.theme=t;localStorage.setItem('theme',t)}
@@ -29,18 +29,25 @@ function render(){
     <div class="stats"><span class="chip phase">${esc(w.phase)}</span><span class="chip">📊 ${w.volume} km</span>
     <span class="chip">⛰ Sortie longue ${w.longRun} km</span></div>
     <div class="goal">🎯 ${esc(w.goal)}</div>`;
-  $('days').innerHTML=w.days.map((x,i)=>`<button class="d tint ${i===di?'sel':''} ${x.date===todayIso?'today':''}" data-i="${i}" style="--c:${tc(x.type)}">${x.day.slice(0,3)}<b>${x.date.slice(8)}</b></button>`).join('');
+  $('days').innerHTML=w.days.map((x,i)=>`<button class="d tint ${i===di?'sel':''} ${x.date===todayIso?'today':''}" data-i="${i}" style="--c:${tc(x.type)}">${x.done||x.analysis?'<span class="ok">✅</span>':''}${x.day.slice(0,3)}<b>${x.date.slice(8)}</b></button>`).join('');
   const c=$('card');c.style.setProperty('--c',tc(d.type));
   const grid=d.type==='Repos'?'':`<div class="grid"><div class="k"><span>Allure cible</span>${esc(d.pace)}</div>
     <div class="k"><span>FC cible</span>${esc(d.hr)}</div><div class="k"><span>Km estimés</span><b>${d.km} km</b></div>
     <div class="k wide"><span>Remplaçable par vélo en salle</span>🚴 ${esc(d.bike)}</div></div>`;
-  c.innerHTML=`<span class="badge">${esc(d.type)}</span><h2>${esc(d.title)}</h2><div class="date">${fmtLong(d.date)}</div>
-    <div class="content">${esc(d.content)}</div>${grid}`;
+  const hasDone=!!(d.done||d.analysis);
+  const cur=hasDone?tab:'plan';
+  const body=cur==='done'?(d.done||'Pas de données réalisées.'):cur==='ana'?(d.analysis||"Pas d'analyse."):d.content;
+  const tabs=hasDone?`<div class="tabs"><button data-t="plan" class="${cur==='plan'?'on':''}">Prévu</button>
+    <button data-t="done" class="${cur==='done'?'on':''}">Réalisé</button>
+    <button data-t="ana" class="${cur==='ana'?'on':''}">Analyse</button></div>`:'';
+  c.innerHTML=`<span class="badge">${esc(d.type)}${hasDone?' ✅':''}</span><h2>${esc(d.title)}</h2><div class="date">${fmtLong(d.date)}</div>
+    ${tabs}<div class="content">${esc(body)}</div>${grid}`;
+  c.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>{tab=b.dataset.t;render()});
   $('prev').onclick=()=>{if(wi>0)go(wi-1)};
   $('next').onclick=()=>{if(wi<DATA.weeks.length-1)go(wi+1)};
   $('zoom').onclick=()=>{sc=(sc+1)%SCALES.length;localStorage.setItem('scale',sc);applyScale()};
   $('today').onclick=()=>{const t=findToday();wi=t?t.wi:0;di=t?t.di:0;render()};
   $('theme').onclick=()=>{setTheme(dark?'light':'dark');render()};
-  document.querySelectorAll('.d').forEach(b=>b.onclick=()=>{di=+b.dataset.i;render()});
+  document.querySelectorAll('.d').forEach(b=>b.onclick=()=>{di=+b.dataset.i;tab='plan';render()});
 }
 render();

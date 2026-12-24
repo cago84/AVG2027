@@ -18,7 +18,9 @@
      "pace": "-",
      "hr": "Modérée, sans essoufflement",
      "bike": "Non applicable",
-     "km": 0
+     "km": 0,
+     "done": "Renforcement musculaire : 15' (FC 92 moy / 115 max)\nFooting : 2,28 km en 15'44 à 6:55/km (FC 151 moy / 168 max, D+ 45)",
+     "analysis": "Séance de renfo plus courte et plus légère que prévu (15' à FC 92, contre ~35' de squats/fentes/mollets/gainage) : à compléter si tu peux cette semaine, sans stress pour la course.\nLe footing de 2,3 km a une FC élevée (151 moy) pour 6:55/km, alors que l'EF vise 130-145 : à surveiller si ça se reproduit (fatigue, stress, chaleur)."
     },
     {
      "date": "2026-12-22",
@@ -29,7 +31,9 @@
      "pace": "Éch/retour : 5:50 - 6:20/km\nActif : 5:22 - 5:32/km",
      "hr": "Éch/retour 130-145\nActif 146-156",
      "bike": "Non",
-     "km": 8.5
+     "km": 8.5,
+     "done": "8,70 km en 53'22 - D+ 173 - FC 152 moy / 171 max\nÉchauffement : 2,17 km en 15' (6:34 puis 7:19/km)\nBloc 1 : 1,49 km en 7'59 à 5:22/km (FC 156)\nBloc 2 : 1,51 km en 7'59 à 5:17/km (FC 154)\nBloc 3 : 1,51 km en 7'59 à 5:17/km (FC 157)\nRécups : 3 x 2' (258 à 278 m)\nRetour au calme : 1,22 km en 8'20 (6:53/km)",
+     "analysis": "Séance exécutée exactement comme prévue (15' + 3x8' + récup 2' + retour).\nAllure des blocs : 5:17-5:22/km, plus rapide que la zone MP (5:22-5:32) : c'est ton allure 3h45, pas 3h50. Les blocs 2 et 3 sont 5 s/km plus vite que le bloc 1.\nFC 154-157 en moyenne et pic à 171 : en haut de la zone (146-156). C'est le réflexe de Paris (aller plus vite que prévu) : la semaine prochaine, vise 5:25-5:30 et garde la FC comme garde-fou.\nRetour au calme un peu court (8'20 pour 10' prévues)."
     },
     {
      "date": "2026-12-23",
@@ -40,7 +44,9 @@
      "pace": "Si absent :\nÉch/retour : 5:50 - 6:20/km\nActif : 4:05 - 3:55/km",
      "hr": "Si absent :\nÉch/retour 130-145\nActif 165-176",
      "bike": "Non",
-     "km": 7
+     "km": 7,
+     "done": "8,11 km en 49'08 - D+ 278 - FC 150 moy / 171 max\nÉchauffement : 2,68 km en 15'\n8 x 400 m : 3:47 / 3:51 / 3:57 / 3:55 / 4:01 / 4:08 / 4:02 / 4:07 (moy. ~3:58/km, FC 156-161)\nRécups : 1' (35 à 133 m parcourus)\nRetour au calme : 2,0 km en 13'24 (6:34 à 6:48/km)",
+     "analysis": "8x400 m bien exécutés : moyenne ~3:58/km, dans la zone VMA (3:55-4:05).\nDépart trop vif (3:47 et 3:51) puis dérive jusqu'à 4:08 à la 6e : 21 s/km d'écart. Vise 3:58-4:02 régulier dès la 1re rép.\nFC 156-161 en moyenne, pic 171, sous la cible de 165-176 : normal sur des 400 m (la FC monte lentement).\nRécups quasi à l'arrêt (35 à 133 m) : correct pour tenir les reps. Total 8,1 km pour 7 prévus.\nMardi MP puis mercredi VMA : deux jours d'intensité consécutifs, bien encaissés."
     },
     {
      "date": "2026-12-24",
@@ -51,7 +57,9 @@
      "pace": "5:50 - 6:20/km",
      "hr": "130-145",
      "bike": "Oui",
-     "km": 6
+     "km": 6,
+     "done": "",
+     "analysis": ""
     },
     {
      "date": "2026-12-25",
@@ -62,7 +70,9 @@
      "pace": "Si absent :\n5:50 - 6:20/km",
      "hr": "Si absent :\n130-145",
      "bike": "Oui (si footing)",
-     "km": 7
+     "km": 7,
+     "done": "",
+     "analysis": ""
     },
     {
      "date": "2026-12-26",
@@ -73,7 +83,9 @@
      "pace": "-",
      "hr": "-",
      "bike": "-",
-     "km": 0
+     "km": 0,
+     "done": "",
+     "analysis": ""
     },
     {
      "date": "2026-12-27",
@@ -84,7 +96,9 @@
      "pace": "EF : 5:50 - 6:20/km",
      "hr": "EF 130-145",
      "bike": "Non",
-     "km": 16
+     "km": 16,
+     "done": "",
+     "analysis": ""
     }
    ]
   },
@@ -106,7 +120,9 @@
      "pace": "-",
      "hr": "Modérée, sans essoufflement",
      "bike": "Non applicable",
-     "km": 0
+     "km": 0,
+     "done": "",
+     "analysis": ""
     },
     {
      "date": "2026-12-29",
@@ -117,7 +133,9 @@
      "pace": "Éch/retour : 5:50 - 6:20/km\nActif : 5:22 - 5:32/km",
      "hr": "Éch/retour 130-145\nActif 146-156",
      "bike": "Non",
-     "km": 9.5
+     "km": 9.5,
+     "done": "",
+     "analysis": ""
     },
     {
      "date": "2026-12-30",
@@ -128,7 +146,9 @@
      "pace": "Si absent :\nÉch/retour : 5:50 - 6:20/km\nActif : 4:05 - 3:55/km",
      "hr": "Si absent :\nÉch/retour 130-145\nActif 165-176",
      "bike": "Non",
-     "km": 8
+     "km": 8,
+     "done": "",
+     "analysis": ""
     },
     {
      "date": "2026-12-31",
@@ -139,7 +159,9 @@
      "pace": "5:50 - 6:20/km",
      "hr": "130-145",
      "bike": "Oui",
-     "km": 7
+     "km": 7,
+     "done": "",
+     "analysis": ""
     },
     {
      "date": "2027-01-01",
@@ -150,7 +172,9 @@
      "pace": "Si absent :\n5:50 - 6:20/km",
      "hr": "Si absent :\n130-145",
      "bike": "Oui (si footing)",
-     "km": 7
+     "km": 7,
+     "done": "",
+     "analysis": ""
     },
     {
      "date": "2027-01-02",
@@ -161,7 +185,9 @@
      "pace": "6:20 - 7:00/km",
      "hr": "120-135",
      "bike": "Oui",
-     "km": 4
+     "km": 4,
+     "done": "",
+     "analysis": ""
     },
     {
      "date": "2027-01-03",
@@ -172,7 +198,9 @@
      "pace": "EF : 5:50 - 6:20/km",
      "hr": "EF 130-145",
      "bike": "Non",
-     "km": 18
+     "km": 18,
+     "done": "",
+     "analysis": ""
     }
    ]
   },
@@ -194,7 +222,9 @@
      "pace": "-",
      "hr": "Modérée, sans essoufflement",
      "bike": "Non applicable",
-     "km": 0
+     "km": 0,
+     "done": "",
+     "analysis": ""
     },
     {
      "date": "2027-01-05",
@@ -205,7 +235,9 @@
      "pace": "Éch/retour : 5:50 - 6:20/km\nActif : 5:22 - 5:32/km",
      "hr": "Éch/retour 130-145\nActif 146-156",
      "bike": "Non",
-     "km": 12
+     "km": 12,
+     "done": "",
+     "analysis": ""
     },
     {
      "date": "2027-01-06",
@@ -216,7 +248,9 @@
      "pace": "Si absent :\nÉch/retour : 5:50 - 6:20/km\nActif : 4:05 - 3:55/km",
      "hr": "Si absent :\nÉch/retour 130-145\nActif 165-176",
      "bike": "Non",
-     "km": 8
+     "km": 8,
+     "done": "",
+     "analysis": ""
     },
     {
      "date": "2027-01-07",
@@ -227,7 +261,9 @@
      "pace": "5:50 - 6:20/km",
      "hr": "130-145",
      "bike": "Oui",
-     "km": 8
+     "km": 8,
+     "done": "",
+     "analysis": ""
     },
     {
      "date": "2027-01-08",
@@ -238,7 +274,9 @@
      "pace": "Si absent :\n5:50 - 6:20/km",
      "hr": "Si absent :\n130-145",
      "bike": "Oui (si footing)",
-     "km": 8
+     "km": 8,
+     "done": "",
+     "analysis": ""
     },
     {
      "date": "2027-01-09",
@@ -249,7 +287,9 @@
      "pace": "6:20 - 7:00/km",
      "hr": "120-135",
      "bike": "Oui",
-     "km": 4
+     "km": 4,
+     "done": "",
+     "analysis": ""
     },
     {
      "date": "2027-01-10",
@@ -260,7 +300,9 @@
      "pace": "EF : 5:50 - 6:20/km\nMP : 5:22 - 5:32/km",
      "hr": "EF 130-145\nMP 146-156",
      "bike": "Non",
-     "km": 20
+     "km": 20,
+     "done": "",
+     "analysis": ""
     }
    ]
   },
@@ -282,7 +324,9 @@
      "pace": "-",
      "hr": "Légère",
      "bike": "Non applicable",
-     "km": 0
+     "km": 0,
+     "done": "",
+     "analysis": ""
     },
     {
      "date": "2027-01-12",
@@ -293,7 +337,9 @@
      "pace": "Éch/retour : 5:50 - 6:20/km\nActif : 5:05 - 4:50/km",
      "hr": "Éch/retour 130-145\nActif 155-165",
      "bike": "Non",
-     "km": 9
+     "km": 9,
+     "done": "",
+     "analysis": ""
     },
     {
      "date": "2027-01-13",
@@ -304,7 +350,9 @@
      "pace": "Si absent :\nÉch/retour : 5:50 - 6:20/km\nActif : 4:05 - 3:55/km",
      "hr": "Si absent :\nÉch/retour 130-145\nActif 165-176",
      "bike": "Non",
-     "km": 7
+     "km": 7,
+     "done": "",
+     "analysis": ""
     },
     {
      "date": "2027-01-14",
@@ -315,7 +363,9 @@
      "pace": "5:50 - 6:20/km",
      "hr": "130-145",
      "bike": "Oui",
-     "km": 6
+     "km": 6,
+     "done": "",
+     "analysis": ""
     },
     {
      "date": "2027-01-15",
@@ -326,7 +376,9 @@
      "pace": "Si absent :\n5:50 - 6:20/km",
      "hr": "Si absent :\n130-145",
      "bike": "Oui (si footing)",
-     "km": 7
+     "km": 7,
+     "done": "",
+     "analysis": ""
     },
     {
      "date": "2027-01-16",
@@ -337,7 +389,9 @@
      "pace": "-",
      "hr": "-",
      "bike": "-",
-     "km": 0
+     "km": 0,
+     "done": "",
+     "analysis": ""
     },
     {
      "date": "2027-01-17",
@@ -348,7 +402,9 @@
      "pace": "EF : 5:50 - 6:20/km",
      "hr": "EF 130-145",
      "bike": "Non",
-     "km": 15
+     "km": 15,
+     "done": "",
+     "analysis": ""
     }
    ]
   },
@@ -370,7 +426,9 @@
      "pace": "-",
      "hr": "Modérée, sans essoufflement",
      "bike": "Non applicable",
-     "km": 0
+     "km": 0,
+     "done": "",
+     "analysis": ""
     },
     {
      "date": "2027-01-19",
@@ -381,7 +439,9 @@
      "pace": "Éch/retour : 5:50 - 6:20/km\nActif : 5:22 - 5:32/km",
      "hr": "Éch/retour 130-145\nActif 146-156",
      "bike": "Non",
-     "km": 14
+     "km": 14,
+     "done": "",
+     "analysis": ""
     },
     {
      "date": "2027-01-20",
@@ -392,7 +452,9 @@
      "pace": "Si absent :\nÉch/retour : 5:50 - 6:20/km\nActif : 4:35 - 4:25/km",
      "hr": "Si absent :\nÉch/retour 130-145\nActif 160-168",
      "bike": "Non",
-     "km": 8
+     "km": 8,
+     "done": "",
+     "analysis": ""
     },
     {
      "date": "2027-01-21",
@@ -403,7 +465,9 @@
      "pace": "5:50 - 6:20/km",
      "hr": "130-145",
      "bike": "Oui",
-     "km": 8
+     "km": 8,
+     "done": "",
+     "analysis": ""
     },
     {
      "date": "2027-01-22",
@@ -414,7 +478,9 @@
      "pace": "Si absent :\n5:50 - 6:20/km",
      "hr": "Si absent :\n130-145",
      "bike": "Oui (si footing)",
-     "km": 8
+     "km": 8,
+     "done": "",
+     "analysis": ""
     },
     {
      "date": "2027-01-23",
@@ -425,7 +491,9 @@
      "pace": "6:20 - 7:00/km",
      "hr": "120-135",
      "bike": "Oui",
-     "km": 4
+     "km": 4,
+     "done": "",
+     "analysis": ""
     },
     {
      "date": "2027-01-24",
@@ -436,7 +504,9 @@
      "pace": "EF : 5:50 - 6:20/km\nMP : 5:22 - 5:32/km",
      "hr": "EF 130-145\nMP 146-156",
      "bike": "Non",
-     "km": 22
+     "km": 22,
+     "done": "",
+     "analysis": ""
     }
    ]
   },
@@ -458,7 +528,9 @@
      "pace": "-",
      "hr": "Modérée, sans essoufflement",
      "bike": "Non applicable",
-     "km": 0
+     "km": 0,
+     "done": "",
+     "analysis": ""
     },
     {
      "date": "2027-01-26",
@@ -469,7 +541,9 @@
      "pace": "Éch/retour : 5:50 - 6:20/km\nActif : 5:22 - 5:32/km",
      "hr": "Éch/retour 130-145\nActif 146-156",
      "bike": "Non",
-     "km": 15
+     "km": 15,
+     "done": "",
+     "analysis": ""
     },
     {
      "date": "2027-01-27",
@@ -480,7 +554,9 @@
      "pace": "Si absent :\nÉch/retour : 5:50 - 6:20/km\nActif : 4:35 - 4:25/km",
      "hr": "Si absent :\nÉch/retour 130-145\nActif 160-168",
      "bike": "Non",
-     "km": 9
+     "km": 9,
+     "done": "",
+     "analysis": ""
     },
     {
      "date": "2027-01-28",
@@ -491,7 +567,9 @@
      "pace": "5:50 - 6:20/km",
      "hr": "130-145",
      "bike": "Oui",
-     "km": 8
+     "km": 8,
+     "done": "",
+     "analysis": ""
     },
     {
      "date": "2027-01-29",
@@ -502,7 +580,9 @@
      "pace": "Si absent :\n5:50 - 6:20/km",
      "hr": "Si absent :\n130-145",
      "bike": "Oui (si footing)",
-     "km": 7
+     "km": 7,
+     "done": "",
+     "analysis": ""
     },
     {
      "date": "2027-01-30",
@@ -513,7 +593,9 @@
      "pace": "6:20 - 7:00/km",
      "hr": "120-135",
      "bike": "Oui",
-     "km": 4
+     "km": 4,
+     "done": "",
+     "analysis": ""
     },
     {
      "date": "2027-01-31",
@@ -524,7 +606,9 @@
      "pace": "EF : 5:50 - 6:20/km\nMP : 5:22 - 5:32/km",
      "hr": "EF 130-145\nMP 146-156",
      "bike": "Non",
-     "km": 24
+     "km": 24,
+     "done": "",
+     "analysis": ""
     }
    ]
   },
@@ -546,7 +630,9 @@
      "pace": "-",
      "hr": "Légère",
      "bike": "Non applicable",
-     "km": 0
+     "km": 0,
+     "done": "",
+     "analysis": ""
     },
     {
      "date": "2027-02-02",
@@ -557,7 +643,9 @@
      "pace": "Éch/retour : 5:50 - 6:20/km\nActif : 5:05 - 4:50/km",
      "hr": "Éch/retour 130-145\nActif 155-165",
      "bike": "Non",
-     "km": 10
+     "km": 10,
+     "done": "",
+     "analysis": ""
     },
     {
      "date": "2027-02-03",
@@ -568,7 +656,9 @@
      "pace": "Si absent :\nÉch/retour : 5:50 - 6:20/km\nActif : 4:05 - 3:55/km",
      "hr": "Si absent :\nÉch/retour 130-145\nActif 165-176",
      "bike": "Non",
-     "km": 7
+     "km": 7,
+     "done": "",
+     "analysis": ""
     },
     {
      "date": "2027-02-04",
@@ -579,7 +669,9 @@
      "pace": "5:50 - 6:20/km",
      "hr": "130-145",
      "bike": "Oui",
-     "km": 6
+     "km": 6,
+     "done": "",
+     "analysis": ""
     },
     {
      "date": "2027-02-05",
@@ -590,7 +682,9 @@
      "pace": "-",
      "hr": "-",
      "bike": "-",
-     "km": 0
+     "km": 0,
+     "done": "",
+     "analysis": ""
     },
     {
      "date": "2027-02-06",
@@ -601,7 +695,9 @@
      "pace": "5:50 - 6:20/km",
      "hr": "130-145",
      "bike": "Non",
-     "km": 4
+     "km": 4,
+     "done": "",
+     "analysis": ""
     },
     {
      "date": "2027-02-07",
@@ -612,7 +708,9 @@
      "pace": "Semi : 5:05 - 5:10/km (réglage course)",
      "hr": "Plafond 160 jusqu'au km 15",
      "bike": "Non",
-     "km": 23
+     "km": 23,
+     "done": "",
+     "analysis": ""
     }
    ]
   },
@@ -634,7 +732,9 @@
      "pace": "-",
      "hr": "Légère",
      "bike": "Non applicable",
-     "km": 0
+     "km": 0,
+     "done": "",
+     "analysis": ""
     },
     {
      "date": "2027-02-09",
@@ -645,7 +745,9 @@
      "pace": "Éch/retour : 5:50 - 6:20/km\nActif : 5:22 - 5:32/km",
      "hr": "Éch/retour 130-145\nActif 146-156",
      "bike": "Non",
-     "km": 15
+     "km": 15,
+     "done": "",
+     "analysis": ""
     },
     {
      "date": "2027-02-10",
@@ -656,7 +758,9 @@
      "pace": "Si absent :\nÉch/retour : 5:50 - 6:20/km\nActif : 4:35 - 4:25/km",
      "hr": "Si absent :\nÉch/retour 130-145\nActif 160-168",
      "bike": "Non",
-     "km": 7
+     "km": 7,
+     "done": "",
+     "analysis": ""
     },
     {
      "date": "2027-02-11",
@@ -667,7 +771,9 @@
      "pace": "5:50 - 6:20/km",
      "hr": "130-145",
      "bike": "Oui",
-     "km": 7
+     "km": 7,
+     "done": "",
+     "analysis": ""
     },
     {
      "date": "2027-02-12",
@@ -678,7 +784,9 @@
      "pace": "Si absent :\n5:50 - 6:20/km",
      "hr": "Si absent :\n130-145",
      "bike": "Oui (si footing)",
-     "km": 6
+     "km": 6,
+     "done": "",
+     "analysis": ""
     },
     {
      "date": "2027-02-13",
@@ -689,7 +797,9 @@
      "pace": "-",
      "hr": "-",
      "bike": "-",
-     "km": 0
+     "km": 0,
+     "done": "",
+     "analysis": ""
     },
     {
      "date": "2027-02-14",
@@ -700,7 +810,9 @@
      "pace": "EF : 5:50 - 6:20/km\nMP : 5:22 - 5:32/km",
      "hr": "EF 130-145\nMP 146-156",
      "bike": "Non",
-     "km": 32
+     "km": 32,
+     "done": "",
+     "analysis": ""
     }
    ]
   },
@@ -722,7 +834,9 @@
      "pace": "-",
      "hr": "-",
      "bike": "-",
-     "km": 0
+     "km": 0,
+     "done": "",
+     "analysis": ""
     },
     {
      "date": "2027-02-16",
@@ -733,7 +847,9 @@
      "pace": "Éch/retour : 5:50 - 6:20/km\nActif : 5:22 - 5:32/km",
      "hr": "Éch/retour 130-145\nActif 146-156",
      "bike": "Non",
-     "km": 12
+     "km": 12,
+     "done": "",
+     "analysis": ""
     },
     {
      "date": "2027-02-17",
@@ -744,7 +860,9 @@
      "pace": "Si absent :\n5:50 - 6:20/km",
      "hr": "Si absent :\n130-145",
      "bike": "Oui (si footing)",
-     "km": 7
+     "km": 7,
+     "done": "",
+     "analysis": ""
     },
     {
      "date": "2027-02-18",
@@ -755,7 +873,9 @@
      "pace": "5:50 - 6:20/km",
      "hr": "130-145",
      "bike": "Oui",
-     "km": 6
+     "km": 6,
+     "done": "",
+     "analysis": ""
     },
     {
      "date": "2027-02-19",
@@ -766,7 +886,9 @@
      "pace": "Si absent :\n6:20 - 7:00/km",
      "hr": "Si absent :\n120-135",
      "bike": "Oui (si footing)",
-     "km": 5
+     "km": 5,
+     "done": "",
+     "analysis": ""
     },
     {
      "date": "2027-02-20",
@@ -777,7 +899,9 @@
      "pace": "-",
      "hr": "Libre",
      "bike": "-",
-     "km": 0
+     "km": 0,
+     "done": "",
+     "analysis": ""
     },
     {
      "date": "2027-02-21",
@@ -788,7 +912,9 @@
      "pace": "-",
      "hr": "Libre",
      "bike": "-",
-     "km": 0
+     "km": 0,
+     "done": "",
+     "analysis": ""
     }
    ]
   },
@@ -810,7 +936,9 @@
      "pace": "-",
      "hr": "Libre",
      "bike": "-",
-     "km": 0
+     "km": 0,
+     "done": "",
+     "analysis": ""
     },
     {
      "date": "2027-02-23",
@@ -821,7 +949,9 @@
      "pace": "-",
      "hr": "Libre",
      "bike": "-",
-     "km": 0
+     "km": 0,
+     "done": "",
+     "analysis": ""
     },
     {
      "date": "2027-02-24",
@@ -832,7 +962,9 @@
      "pace": "Option : 6:20 - 7:00/km",
      "hr": "Option : 120-135",
      "bike": "-",
-     "km": 0
+     "km": 0,
+     "done": "",
+     "analysis": ""
     },
     {
      "date": "2027-02-25",
@@ -843,7 +975,9 @@
      "pace": "-",
      "hr": "Libre",
      "bike": "-",
-     "km": 0
+     "km": 0,
+     "done": "",
+     "analysis": ""
     },
     {
      "date": "2027-02-26",
@@ -854,7 +988,9 @@
      "pace": "-",
      "hr": "Libre",
      "bike": "-",
-     "km": 0
+     "km": 0,
+     "done": "",
+     "analysis": ""
     },
     {
      "date": "2027-02-27",
@@ -865,7 +1001,9 @@
      "pace": "-",
      "hr": "-",
      "bike": "-",
-     "km": 0
+     "km": 0,
+     "done": "",
+     "analysis": ""
     },
     {
      "date": "2027-02-28",
@@ -876,7 +1014,9 @@
      "pace": "EF : 5:50 - 6:20/km",
      "hr": "130-145",
      "bike": "Non",
-     "km": 11
+     "km": 11,
+     "done": "",
+     "analysis": ""
     }
    ]
   },
@@ -898,7 +1038,9 @@
      "pace": "-",
      "hr": "-",
      "bike": "-",
-     "km": 0
+     "km": 0,
+     "done": "",
+     "analysis": ""
     },
     {
      "date": "2027-03-02",
@@ -909,7 +1051,9 @@
      "pace": "Éch/retour : 5:50 - 6:20/km\nActif : 5:22 - 5:32/km",
      "hr": "Éch/retour 130-145\nActif 146-156",
      "bike": "Non",
-     "km": 9
+     "km": 9,
+     "done": "",
+     "analysis": ""
     },
     {
      "date": "2027-03-03",
@@ -920,7 +1064,9 @@
      "pace": "Si absent :\n5:50 - 6:20/km",
      "hr": "Si absent :\n130-145",
      "bike": "Oui (si footing)",
-     "km": 5
+     "km": 5,
+     "done": "",
+     "analysis": ""
     },
     {
      "date": "2027-03-04",
@@ -931,7 +1077,9 @@
      "pace": "5:50 - 6:20/km",
      "hr": "130-145",
      "bike": "Oui",
-     "km": 5
+     "km": 5,
+     "done": "",
+     "analysis": ""
     },
     {
      "date": "2027-03-05",
@@ -942,7 +1090,9 @@
      "pace": "Si absent :\n5:50 - 6:20/km",
      "hr": "Si absent :\n130-145",
      "bike": "Oui (si footing)",
-     "km": 5
+     "km": 5,
+     "done": "",
+     "analysis": ""
     },
     {
      "date": "2027-03-06",
@@ -953,7 +1103,9 @@
      "pace": "-",
      "hr": "-",
      "bike": "-",
-     "km": 0
+     "km": 0,
+     "done": "",
+     "analysis": ""
     },
     {
      "date": "2027-03-07",
@@ -964,7 +1116,9 @@
      "pace": "EF : 5:50 - 6:20/km\nMP : 5:22 - 5:32/km",
      "hr": "EF 130-145\nMP 146-156",
      "bike": "Non",
-     "km": 16
+     "km": 16,
+     "done": "",
+     "analysis": ""
     }
    ]
   },
@@ -986,7 +1140,9 @@
      "pace": "-",
      "hr": "-",
      "bike": "-",
-     "km": 0
+     "km": 0,
+     "done": "",
+     "analysis": ""
     },
     {
      "date": "2027-03-09",
@@ -997,7 +1153,9 @@
      "pace": "Éch/retour : 5:50 - 6:20/km\nActif : 5:22 - 5:32/km",
      "hr": "Éch/retour 130-145\nActif 146-156",
      "bike": "Non",
-     "km": 8
+     "km": 8,
+     "done": "",
+     "analysis": ""
     },
     {
      "date": "2027-03-10",
@@ -1008,7 +1166,9 @@
      "pace": "5:50 - 6:20/km",
      "hr": "130-145",
      "bike": "Oui",
-     "km": 5
+     "km": 5,
+     "done": "",
+     "analysis": ""
     },
     {
      "date": "2027-03-11",
@@ -1019,7 +1179,9 @@
      "pace": "6:20 - 7:00/km",
      "hr": "120-135",
      "bike": "Oui",
-     "km": 4
+     "km": 4,
+     "done": "",
+     "analysis": ""
     },
     {
      "date": "2027-03-12",
@@ -1030,7 +1192,9 @@
      "pace": "-",
      "hr": "-",
      "bike": "-",
-     "km": 0
+     "km": 0,
+     "done": "",
+     "analysis": ""
     },
     {
      "date": "2027-03-13",
@@ -1041,7 +1205,9 @@
      "pace": "6:20 - 7:00/km",
      "hr": "Libre, très bas",
      "bike": "Non",
-     "km": 3
+     "km": 3,
+     "done": "",
+     "analysis": ""
     },
     {
      "date": "2027-03-14",
@@ -1052,7 +1218,9 @@
      "pace": "MP : 5:27/km (zone 5:22 - 5:32/km)",
      "hr": "≤ 156 bpm jusqu'au km 30",
      "bike": "Non",
-     "km": 42.195
+     "km": 42.195,
+     "done": "",
+     "analysis": ""
     }
    ]
   }
