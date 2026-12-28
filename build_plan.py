@@ -26,6 +26,16 @@ def num(v):
     return v if isinstance(v, (int, float)) else 0
 
 
+def pct(v):
+    if not isinstance(v, (int, float)):
+        return None
+    return round(v * 100) if v <= 1 else round(v)
+
+
+def note(v):
+    return v if isinstance(v, (int, float)) else None
+
+
 def txt(v):
     return "" if v is None else str(v).strip()
 
@@ -60,6 +70,8 @@ def main():
             "hr": txt(r[7].value), "bike": txt(r[8].value), "km": num(r[9].value),
             "done": txt(r[10].value) if len(r) > 10 else "",
             "analysis": txt(r[11].value) if len(r) > 11 else "",
+            "pct": pct(r[12].value) if len(r) > 12 else None,
+            "note": note(r[13].value) if len(r) > 13 else None,
         })
 
     data = {"weeks": [weeks[k] for k in sorted(weeks)],
