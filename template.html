@@ -39,7 +39,7 @@ main{flex:1;min-height:0;display:flex;flex-direction:column;background:var(--car
 :root[data-theme=dark] .badge{color:#fff;background:color-mix(in srgb,var(--c) 45%,#1c212b)}
 h2{font-size:1.5rem;line-height:1.2}
 .date{color:var(--muted);font-size:.95rem}
-.content{flex:1 0 auto;white-space:pre-line;font-size:1.1rem;line-height:1.45;
+.content{flex:0 0 auto;white-space:pre-line;font-size:1.1rem;line-height:1.45;
   border-top:1px solid var(--line);padding-top:8px}
 .tabs{display:flex;gap:6px;flex:none}
 .tabs button{flex:1;height:36px;font-size:.95rem;font-weight:600}
@@ -57,6 +57,21 @@ h2{font-size:1.5rem;line-height:1.2}
 .k{background:var(--bg);border-radius:10px;padding:7px 9px;font-size:.98rem;white-space:pre-line}
 .k span{display:block;color:var(--muted);font-size:.75rem;text-transform:uppercase;letter-spacing:.04em}
 .k.wide{grid-column:span 2}
+.row{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.k.km{display:flex;justify-content:space-between;align-items:center}
+.k.bike{background:#ffe0b2;color:#1d2330}
+.k.bike span{color:#8a4b00}
+.top img{width:42px;height:42px;border-radius:50%;flex:none}
+.top button{min-width:36px;height:36px;padding:0 4px}
+.top em{font-style:normal;font-size:.75rem;white-space:nowrap;background:#e6147a;color:#fff;border-radius:999px;padding:2px 7px;vertical-align:middle}
+.wknav{display:flex;align-items:center;gap:8px;margin-top:6px}
+.wknav span{flex:1;text-align:center;color:var(--muted);font-size:.95rem}
+.wknav button{height:30px;min-width:48px}
+.gauge{height:6px;border-radius:3px;background:var(--card);overflow:hidden;margin-bottom:6px}
+.gauge i{display:block;height:100%;background:#2e9e5b}
+.meta{display:flex;justify-content:space-between;align-items:flex-end;padding:2px 2px 0;min-height:18px}
+.meta small{font-size:min(.65rem,11px);font-weight:600;letter-spacing:-.02em}
+.meta i{font-style:normal;font-size:min(.85rem,14px);margin-left:auto}
 </style>
 </head>
 <body>

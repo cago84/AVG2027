@@ -114,7 +114,8 @@
      "pct": 75,
      "note": 7
     }
-   ]
+   ],
+   "done": 50.55
   },
   {
    "num": 2,
@@ -230,7 +231,8 @@
      "pct": null,
      "note": null
     }
-   ]
+   ],
+   "done": 11.32
   },
   {
    "num": 3,
@@ -346,7 +348,8 @@
      "pct": null,
      "note": null
     }
-   ]
+   ],
+   "done": 0
   },
   {
    "num": 4,
@@ -462,7 +465,8 @@
      "pct": null,
      "note": null
     }
-   ]
+   ],
+   "done": 0
   },
   {
    "num": 5,
@@ -578,7 +582,8 @@
      "pct": null,
      "note": null
     }
-   ]
+   ],
+   "done": 0
   },
   {
    "num": 6,
@@ -694,7 +699,8 @@
      "pct": null,
      "note": null
     }
-   ]
+   ],
+   "done": 0
   },
   {
    "num": 7,
@@ -810,7 +816,8 @@
      "pct": null,
      "note": null
     }
-   ]
+   ],
+   "done": 0
   },
   {
    "num": 8,
@@ -926,7 +933,8 @@
      "pct": null,
      "note": null
     }
-   ]
+   ],
+   "done": 0
   },
   {
    "num": 9,
@@ -1042,7 +1050,8 @@
      "pct": null,
      "note": null
     }
-   ]
+   ],
+   "done": 0
   },
   {
    "num": 10,
@@ -1158,7 +1167,8 @@
      "pct": null,
      "note": null
     }
-   ]
+   ],
+   "done": 0
   },
   {
    "num": 11,
@@ -1274,7 +1284,8 @@
      "pct": null,
      "note": null
     }
-   ]
+   ],
+   "done": 0
   },
   {
    "num": 12,
@@ -1390,7 +1401,8 @@
      "pct": null,
      "note": null
     }
-   ]
+   ],
+   "done": 0
   }
  ],
  "phaseColors": {
