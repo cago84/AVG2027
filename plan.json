@@ -135,10 +135,10 @@
      "hr": "Modérée, sans essoufflement",
      "bike": "Non applicable",
      "km": 0,
-     "done": "",
-     "analysis": "",
-     "pct": null,
-     "note": null
+     "done": "Musculation : 29'01 au total (27'54 de temps actif)\nFC 96 moy / 151 max\nFichier FIT sans détail des exercices ni des répétitions.",
+     "analysis": "Durée réalisée d'environ 29 min, contre environ 35 min estimées pour le renforcement prévu : séance partiellement réalisée (environ 80 %). La FC moyenne de 96 bpm est cohérente avec une séance de renforcement sans effort cardiovasculaire continu. Le fichier Nolio ne détaille pas les squats, fentes, mollets et gainage : impossible de confirmer les séries et répétitions. À compléter si certains exercices prévus n'ont pas été faits, sans chercher à rattraper la séance.",
+     "pct": 80,
+     "note": 7
     },
     {
      "date": "2026-12-29",
@@ -150,10 +150,10 @@
      "hr": "Éch/retour 130-145\nActif 146-156",
      "bike": "Non",
      "km": 9.5,
-     "done": "",
-     "analysis": "",
-     "pct": null,
-     "note": null
+     "done": "11,32 km en 1h08'56 - D+ 254 m - FC 157 moy / 174 max\nÉchauffement : ~15' (2,03 km, environ 7:24/km)\nBloc 1 : 10' à ~5:20/km (FC moy. ~159)\nBloc 2 : 10' à ~5:20/km (FC moy. ~161)\nBloc 3 : 10' à ~5:22/km (FC moy. ~160)\nRécupérations : 3 x 2' trot\nRetour au calme : prolongé, environ 18' au total",
+     "analysis": "Structure principale respectée : échauffement, 3 x 10' et 3 récupérations de 2'. Les blocs sont réguliers, autour de 5:20/km, soit légèrement plus vite que la cible (5:22-5:32/km), mais dans la tolérance de 3 s/km. La FC moyenne des blocs (environ 159-161 bpm) dépasse légèrement la cible haute de 156 bpm, avec une dérive sur le 2e bloc ; le pic global atteint 174 bpm. Le retour au calme est plus long que les 10' prévus. Séance bien accomplie, mais cherche à rester vers 5:25-5:30/km et à contenir la FC sur les prochains blocs MP.",
+     "pct": 88,
+     "note": 8
     },
     {
      "date": "2026-12-30",
@@ -701,8 +701,8 @@
    "start": "2027-02-01",
    "end": "2027-02-07",
    "phase": "Spécifique",
-   "volume": 37,
-   "longRun": 11,
+   "volume": 43,
+   "longRun": 17,
    "goal": "TRAIL 7 km dimanche 7/02 (remplace le semi test) + footing de récupération le soir",
    "days": [
     {
@@ -798,13 +798,13 @@
     {
      "date": "2027-02-07",
      "day": "Dimanche",
-     "title": "TRAIL 7 km + footing recup",
-     "type": "Trail 7 km + footing recup 40min",
-     "content": "15-20' éch + 4 lignes droites\n7 km en trail : effort soutenu mais contrôlé\nMontées : marche active si c'est raide\nDescentes : contrôlées (protège les quadriceps)\n10' retour au calme\n\n40' EF très tranquille, en fin de journée (3-4 h après le trail)\nTerrain plat, pas de côte",
-     "pace": "Pas d'allure cible : pilote à l'effort et à la FC\n\nRécup : 6:20 - 7:00/km",
-     "hr": "Course : 160-175, sans dépasser dans le 1er km\n\nrecup: 120/135",
-     "bike": "Non",
-     "km": 11,
+     "title": "TRAIL 7 km + footing de récupération",
+     "type": "Trail 7 km",
+     "content": "15-20' éch + 4 lignes droites\n7 km en trail : effort soutenu mais contrôlé\nMontées : marche active si c'est raide\nDescentes : contrôlées (protège les quadriceps)\n10' retour au calme\nSOIR (3-4 h après le trail) : footing de récupération 40' EF très tranquille, terrain plat, pas de côte",
+     "pace": "Trail : pas d'allure cible, pilote à l'effort et à la FC\nFooting du soir : 6:20 - 7:00/km",
+     "hr": "Trail : 160-175, sans dépasser dans le 1er km\nFooting du soir : 120-135",
+     "bike": "Partiel (footing du soir oui, trail non)",
+     "km": 17,
      "done": "",
      "analysis": "",
      "pct": null,
@@ -1406,7 +1406,7 @@
   "Footing": "#C6E0B4",
   "Repos": "#D9D9D9",
   "Sortie longue": "#A9D08E",
-  "Trail 7 km + footing recup 40min": "#FFC7CE",
+  "Trail 7 km": "#FFC7CE",
   "Ski": "#BDD7EE",
   "Course objectif": "#FF7C80"
  }
