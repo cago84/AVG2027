@@ -151,9 +151,9 @@
      "hr": "Éch/retour 130-145\nActif 146-156",
      "bike": "Non",
      "km": 9.5,
-     "done": "11,32 km en 1h08'56 - D+ 254 m - FC 157 moy / 174 max\nÉchauffement : ~15' (2,03 km, environ 7:24/km)\nBloc 1 : 10' à ~5:20/km (FC moy. ~159)\nBloc 2 : 10' à ~5:20/km (FC moy. ~161)\nBloc 3 : 10' à ~5:22/km (FC moy. ~160)\nRécupérations : 3 x 2' trot\nRetour au calme : prolongé, environ 18' au total",
-     "analysis": "Structure principale respectée : échauffement, 3 x 10' et 3 récupérations de 2'. Les blocs sont réguliers, autour de 5:20/km, soit légèrement plus vite que la cible (5:22-5:32/km), mais dans la tolérance de 3 s/km. La FC moyenne des blocs (environ 159-161 bpm) dépasse légèrement la cible haute de 156 bpm, avec une dérive sur le 2e bloc ; le pic global atteint 174 bpm. Le retour au calme est plus long que les 10' prévus. Séance bien accomplie, mais cherche à rester vers 5:25-5:30/km et à contenir la FC sur les prochains blocs MP.",
-     "pct": 88,
+     "done": "11,32 km en 1h08'56 - D+ 254 m (faux) - FC 157 moy / 174 max\nÉchauffement : ~15' (2,03 km, environ 7:24/km)\nBloc 1 : 10' à ~5:20/km (FC moy. ~159)\nBloc 2 : 10' à ~5:20/km (FC moy. ~161)\nBloc 3 : 10' à ~5:22/km (FC moy. ~160)\nRécupérations : 3 x 2' trot\nRetour au calme : prolongé, environ 18' au total",
+     "analysis": "Structure principale respectée : échauffement, 3 x 10' et 3 récupérations de 2'. Les blocs sont réguliers, autour de 5:20/km, soit légèrement plus vite que la cible (5:22-5:32/km), mais dans la tolérance de 3 s/km. La FC moyenne des blocs (environ 159-161 bpm) dépasse légèrement la cible haute de 156 bpm, avec une dérive sur le 2e bloc ; le pic global atteint 174 bpm. Le retour au calme est plus long que les 10' prévus. Séance bien accomplie, mais cherche à rester vers 5:25-5:30/km et à contenir la FC sur les prochains blocs MP.\nAttention : la FC et le D+ de la montre ne sont pas fiables sur cette séance (route plate, D+ réel 20 m au maximum). Pourcentage recalculé sans la FC : 100 % (88 % avec la FC). Les remarques sur la FC ci-dessus sont à prendre avec réserve.",
+     "pct": 100,
      "note": 8
     },
     {
@@ -166,9 +166,9 @@
      "hr": "Si absent :\nÉch/retour 130-145\nActif 165-176",
      "bike": "Non",
      "km": 8,
-     "done": "7,36 km en 48'58 - D+ 210 m - FC 143 moy / 171 max\nÉchauffement : 1,38 km en 12'50\n10 x 400 m : 3:54 / 4:00 / 4:00 / 4:05 / 3:58 / 4:00 / 4:05 / 4:05 / 4:00 / 4:02 par km\nRécupérations : 9 x 1' trot (environ 48 à 84 m)\nRetour au calme : 1,34 km en 10'00",
-     "analysis": "Les 10 répétitions de 400 m sont réalisées. Allure moyenne proche de 4:01/km, très régulière : 9 répétitions dans la zone 3:55-4:05/km et une à 3:54/km (écart de seulement 1 s/km). Échauffement un peu court (environ 13' au lieu de 15'), retour au calme conforme (10'). La FC moyenne des répétitions reste souvent sous la cible 165-176 bpm (environ 140-163 bpm), mais les pics atteignent 171 bpm : sur des fractions de 400 m, la FC a un temps de retard et ne reflète pas instantanément l'intensité. Séance bien exécutée, avec une bonne régularité ; ne cherche pas à accélérer davantage pour faire monter la FC.",
-     "pct": 84,
+     "done": "7,36 km en 48'58 - D+ 210 m (faux) - FC 143 moy / 171 max\nÉchauffement : 1,38 km en 12'50\n10 x 400 m : 3:54 / 4:00 / 4:00 / 4:05 / 3:58 / 4:00 / 4:05 / 4:05 / 4:00 / 4:02 par km\nRécupérations : 9 x 1' trot (environ 48 à 84 m)\nRetour au calme : 1,34 km en 10'00",
+     "analysis": "Les 10 répétitions de 400 m sont réalisées. Allure moyenne proche de 4:01/km, très régulière : 9 répétitions dans la zone 3:55-4:05/km et une à 3:54/km (écart de seulement 1 s/km). Échauffement un peu court (environ 13' au lieu de 15'), retour au calme conforme (10'). La FC moyenne des répétitions reste souvent sous la cible 165-176 bpm (environ 140-163 bpm), mais les pics atteignent 171 bpm : sur des fractions de 400 m, la FC a un temps de retard et ne reflète pas instantanément l'intensité. Séance bien exécutée, avec une bonne régularité ; ne cherche pas à accélérer davantage pour faire monter la FC.\nAttention : la FC et le D+ de la montre ne sont pas fiables sur cette séance (route plate, D+ réel 20 m au maximum). Pourcentage recalculé sans la FC : 97 % (84 % avec la FC). Les remarques sur la FC ci-dessus sont à prendre avec réserve.",
+     "pct": 97,
      "note": 8.5
     },
     {
@@ -181,9 +181,9 @@
      "hr": "130-145",
      "bike": "Oui",
      "km": 7,
-     "done": "Course à pied : 8,29 km en 50'12 à 6:04/km - D+ 89 m - FC 126 moy / 157 max\nMusculation : 34'10 - FC 118 moy / 169 max\nLe fichier FIT ne détaille pas les exercices de musculation.",
-     "analysis": "Footing : durée respectée (50'12 pour 50' prévus), distance de 8,29 km. Allure moyenne de 6:04/km, bien dans la zone EF prévue (5:50-6:20/km). FC moyenne de 126 bpm, légèrement sous la cible 130-145 (écart de 4 bpm), mais cohérente avec une sortie facile et maîtrisée ; pic à 157 bpm. D+ 89 m.\nMusculation : 34'10 réalisées pour 20' prévues. Le volume est effectué, mais le FIT ne permet pas de confirmer le contenu précis (pompes, tirage, épaules, gainage).\nSéance globale très bien réalisée : course conforme et renforcement effectué. Le léger écart de FC ne remet pas en cause la qualité de l'endurance fondamentale.",
-     "pct": 96,
+     "done": "Course à pied : 8,29 km en 50'12 à 6:04/km - D+ 89 m (faux) - FC 126 moy / 157 max\nMusculation : 34'10 - FC 118 moy / 169 max\nLe fichier FIT ne détaille pas les exercices de musculation.",
+     "analysis": "Footing : durée respectée (50'12 pour 50' prévus), distance de 8,29 km. Allure moyenne de 6:04/km, bien dans la zone EF prévue (5:50-6:20/km). FC moyenne de 126 bpm, légèrement sous la cible 130-145 (écart de 4 bpm), mais cohérente avec une sortie facile et maîtrisée ; pic à 157 bpm. D+ 89 m.\nMusculation : 34'10 réalisées pour 20' prévues. Le volume est effectué, mais le FIT ne permet pas de confirmer le contenu précis (pompes, tirage, épaules, gainage).\nSéance globale très bien réalisée : course conforme et renforcement effectué. Le léger écart de FC ne remet pas en cause la qualité de l'endurance fondamentale.\nAttention : la FC et le D+ de la montre ne sont pas fiables sur cette séance (route plate, D+ réel 20 m au maximum). Pourcentage recalculé sans la FC : 100 % (96 % avec la FC). Les remarques sur la FC ci-dessus sont à prendre avec réserve.",
+     "pct": 100,
      "note": 9
     },
     {
@@ -196,10 +196,10 @@
      "hr": "EF 120-135\nSprints : non pertinent (10'')",
      "bike": "Partiel (footing oui, sprints à pied)",
      "km": 4,
-     "done": "",
-     "analysis": "",
-     "pct": null,
-     "note": null
+     "done": "Footing : 5,09 km en 30'54 à 6:04/km (FC 148 moy / 174 max, D+ 158 (faux))\nPar km : 6:02 / 5:59 / 6:00 / 6:10 / 6:09 (FC 146-152)\nSprints en côte : 7 x ~20'' (67 à 90 m, 3:57 à 4:38/km, FC 117-144), récup 40-60'' en marchant\nRetour au calme : 0,72 km à 6:07/km (FC 159)\nTotal : 6,92 km en 43'04",
+     "analysis": "Footing fait en 30' comme prévu, mais trop vite : 6:04/km contre 6:20-7:00 visés, et FC 148 en moyenne pour 120-135 (146-152 à chaque km).\nLa veille, la même allure de 6:04 donnait une FC de 126 : +22 bpm aujourd'hui. Le parcours est de route plate (le D+ de 158 m affiché est faux) : le relief n'explique pas l'écart. Soit un lendemain de réveillon (sommeil court), soit un capteur de FC qui lit trop haut. Sur un footing de récupération, ralentis franchement ou marche dans les côtes.\nCôtes : 7 sprints de ~20'' au lieu de 6 de 10''. Bien exécutés (3:57 à 4:38/km en pente, récup en marchant) mais deux fois plus longs que prévu : garde 10'' pour ne pas ajouter de fatigue.\nSeuil de demain (3x8') : si les jambes sont lourdes ou la FC au réveil est haute, passe à 2x8'.\nAttention : la FC et le D+ de la montre ne sont pas fiables sur cette séance (route plate, D+ réel 20 m au maximum). Pourcentage recalculé sans la FC : 69 % (55 % avec la FC). Les remarques sur la FC ci-dessus sont à prendre avec réserve.",
+     "pct": 69,
+     "note": 6
     },
     {
      "date": "2027-01-02",
@@ -232,7 +232,7 @@
      "note": null
     }
    ],
-   "done": 26.97
+   "done": 32.06
   },
   {
    "num": 3,
