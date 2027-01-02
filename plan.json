@@ -136,10 +136,10 @@
      "hr": "Modérée, sans essoufflement",
      "bike": "Non applicable",
      "km": 0,
-     "done": "Musculation : 29'01 au total (27'54 de temps actif)\nFC 96 moy / 151 max\nFichier FIT sans détail des exercices ni des répétitions.",
-     "analysis": "Durée réalisée d'environ 29 min, contre environ 35 min estimées pour le renforcement prévu : séance partiellement réalisée (environ 80 %). La FC moyenne de 96 bpm est cohérente avec une séance de renforcement sans effort cardiovasculaire continu. Le fichier Nolio ne détaille pas les squats, fentes, mollets et gainage : impossible de confirmer les séries et répétitions. À compléter si certains exercices prévus n'ont pas été faits, sans chercher à rattraper la séance.",
-     "pct": 80,
-     "note": 7
+     "done": "Musculation (Garmin Connect) : 29'01 dont 27'54 actif - FC 96 moy / 151 max - 145 kcal\nÉchauffement cardio : 5'\nSquats sans charge : 3 séries (répétitions comptées : 3 / 4 / 19)\nFentes marchées : 3 séries (12 / 0 / 8 répétitions comptées)\nMollets : 3 séries (3 / 8 / 5 répétitions comptées)\nGainage (planche) : 3 x 60''\nAutres : 4 séries d'environ 1' non reconnues par la montre (récup 45 à 120'')",
+     "analysis": "Séance complète d'après Garmin Connect : échauffement de 5', puis les 4 blocs prévus (squats, fentes marchées, mollets, gainage) à raison de 3 séries chacun, soit 29' au total pour environ 35' estimées. La structure est respectée à 100 %. Le gainage est tenu 3 x 60'' (45'' prévues).\nLes répétitions comptées par la montre (squats 3/4/19, fentes 12/0/8, mollets 3/8/5) sont inférieures au plan (12, 10 par jambe, 15), mais ce comptage automatique est peu fiable sur ces exercices et les durées de série (30 à 115'') ne permettent pas de trancher : le volume réel est à confirmer par toi.\n4 séries supplémentaires d'environ 1', non reconnues, terminent la séance. FC 96 en moyenne, cohérente avec du renfo.\nPourcentage retenu : 88 % (structure complète, répétitions non vérifiables).",
+     "pct": 88,
+     "note": 8
     },
     {
      "date": "2026-12-29",
@@ -181,8 +181,8 @@
      "hr": "130-145",
      "bike": "Oui",
      "km": 7,
-     "done": "Course à pied : 8,29 km en 50'12 à 6:04/km - D+ 89 m (faux) - FC 126 moy / 157 max\nMusculation : 34'10 - FC 118 moy / 169 max\nLe fichier FIT ne détaille pas les exercices de musculation.",
-     "analysis": "Footing : durée respectée (50'12 pour 50' prévus), distance de 8,29 km. Allure moyenne de 6:04/km, bien dans la zone EF prévue (5:50-6:20/km). FC moyenne de 126 bpm, légèrement sous la cible 130-145 (écart de 4 bpm), mais cohérente avec une sortie facile et maîtrisée ; pic à 157 bpm. D+ 89 m.\nMusculation : 34'10 réalisées pour 20' prévues. Le volume est effectué, mais le FIT ne permet pas de confirmer le contenu précis (pompes, tirage, épaules, gainage).\nSéance globale très bien réalisée : course conforme et renforcement effectué. Le léger écart de FC ne remet pas en cause la qualité de l'endurance fondamentale.\nAttention : la FC et le D+ de la montre ne sont pas fiables sur cette séance (route plate, D+ réel 20 m au maximum). Pourcentage recalculé sans la FC : 100 % (96 % avec la FC). Les remarques sur la FC ci-dessus sont à prendre avec réserve.",
+     "done": "Course à pied : 8,29 km en 50'12 à 6:04/km - D+ 89 m (faux) - FC 126 moy / 157 max\nMusculation (Garmin Connect) : 34'09 dont 29' actif - FC 117 moy / 169 max (FC non fiable) - 232 kcal\nÉchauffement cardio : 5'\nPompes mains décalées : 3 x 20 (récup 60'')\nTirage face : 3 x 20 (récup 60'')\nHaussements d'épaules avec haltères : 3 x 20 (récup 60'')\nGainage : 3 x 60'' (récup 30'')\nHaussement du dentelé en position de chaise : 3 x 60'' (récup 30'')",
+     "analysis": "Footing : durée respectée (50'12 pour 50' prévus), distance de 8,29 km. Allure moyenne de 6:04/km, bien dans la zone EF prévue (5:50-6:20/km). FC moyenne de 126 bpm, légèrement sous la cible 130-145 (écart de 4 bpm), mais cohérente avec une sortie facile et maîtrisée ; pic à 157 bpm. D+ 89 m.\nMusculation (Garmin Connect) : séance plus complète que prévu. Pompes mains décalées 3x20 (prévu 3x12), tirage face 3x20 (prévu tirage élastique 3x12), haussements d'épaules 3x20 (prévu 2x12), gainage 3x60'' (prévu 3x30''), plus 3x60'' de haussement du dentelé en chaise non prévus. Récups de 60'' puis 30'' comme au plan. Au total 34' au lieu de 20' : volume nettement au-dessus du plan, sans conséquence ici, mais à garder en tête pour la fatigue des jours suivants.\nSéance globale très bien réalisée : course conforme et renforcement effectué. Le léger écart de FC ne remet pas en cause la qualité de l'endurance fondamentale.\nAttention : la FC et le D+ de la montre ne sont pas fiables sur cette séance (route plate, D+ réel 20 m au maximum). Pourcentage recalculé sans la FC : 100 % (96 % avec la FC). Les remarques sur la FC ci-dessus sont à prendre avec réserve.",
      "pct": 100,
      "note": 9
     },
